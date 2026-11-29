@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "cleanUrls": true,
+  "cleanUrls": false,
   "rewrites": [
     {
-      "source": "/google9ef0a5db6d7b81a1.html",
+      "source": "/google9ef0a5db6d7b81a1",
       "destination": "/google9ef0a5db6d7b81a1.html"
     }
   ],
