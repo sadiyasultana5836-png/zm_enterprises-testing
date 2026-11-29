@@ -1,6 +1,12 @@
 {
   "version": 2,
   "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/google9ef0a5db6d7b81a1.html",
+      "destination": "/google9ef0a5db6d7b81a1.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
